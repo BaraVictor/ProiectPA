@@ -1,0 +1,3 @@
+C|Limbaj procedural de baza
+POINTER|Variabila care stocheaza o adresa de memorie
+STRUCT|Tip de date compus in C
